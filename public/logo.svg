@@ -1,0 +1,28 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="coffeeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#A0522D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6B3410;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="steamGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8E8E8;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#E8E8E8;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Coffee Cup -->
+  <path d="M60 80 L60 140 Q60 150 70 150 L130 150 Q140 150 140 140 L140 100 L150 100 L150 90 Q150 80 140 80 L60 80 Z" fill="url(#coffeeGradient)" stroke="#5A2A0A" stroke-width="2"/>
+  
+  <!-- Cup Handle -->
+  <path d="M140 100 Q160 100 160 120 Q160 140 140 140" fill="none" stroke="#5A2A0A" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- Coffee Surface -->
+  <ellipse cx="100" cy="100" rx="40" ry="5" fill="#3D1F0A" opacity="0.8"/>
+  
+  <!-- Steam Lines -->
+  <path d="M85 60 Q85 50 80 45" stroke="url(#steamGradient)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M100 60 Q100 50 100 45" stroke="url(#steamGradient)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M115 60 Q115 50 120 45" stroke="url(#steamGradient)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+</svg>
+
